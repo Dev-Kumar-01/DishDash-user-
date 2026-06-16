@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Dish Dash</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="default_web_client_id">511652778204-kmp6pss35sgn759hmk8ecplbtu36vj03.apps.googleusercontent.com</string>
+</resources>
